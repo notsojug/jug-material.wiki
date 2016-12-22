@@ -15,205 +15,275 @@ Auto complete also triggers itself after you press `.` near an object, exploring
 
 ## Shortcut help
 
-(Draft) Everywhere
-	
+Where: Everywhere
+
 Shortcut: `Ctrl-Shift-L`
+
+If you don't know the shortcuts, learn this! Then type some characters to search for specific shortcuts	
 
 ## Contextual fix
 
-(Draft) On errors and warnings, with cursor in the affected line or variable.
-	
+Where: On errors and warnings, with cursor in the affected line or variable.
+
 Shortcut: `Ctrl-1`
+
+Fixes common errors by selecting the suggested entry and pressing `<Enter>`
 
 ## Quick assist: assign to field, assign to variable, extract method, rename in file
 
-(Draft) On lines, variables, method calls, selected code
-	
+Where: On lines, variables, method calls, selected code
+
 Shortcut: `Ctrl-2 (wait) {F,L,M,R}`
+
+Example:
+Type `new Thing()`, then `Ctrl-2 + L`, the, at the cursor, type `myThing`. The result should be `Thing myThing = new Thing()`
+
 
 ## Rename a variable/class/method/file
 
-(Draft) Almost everywhere, with cursor on the item
+(Draft)
+
+Where: Almost everywhere, with cursor on the item
 	
 Shortcut: `Alt-shift-R`
 
 ## Create a test method
 
-(Draft) In a (test) class 
+(Draft)
+
+Where: In a (test) class 
 	
 Shortcut: `test<ctrl-space><enter>`
 
 ## Run tests in normal mode
 
-(Draft) In test classes
+(Draft)
+
+Where: In test classes
 	
 Shortcut: `Alt-shift-X  T`
 
 ## Run tests in debug mode
 
-(Draft) In test classes
+(Draft)
+
+Where: In test classes
 	
 Shortcut: `Alt-shift-D  T`
 
 ## Run tests in normal mode
 
-(Draft) In classes with main method
+(Draft)
+
+Where: In classes with main method
 	
 Shortcut: `Alt-shift-X  J`
 
 ## Run main in debug mode
 
-(Draft) In classes with main method
+(Draft)
+
+Where: In classes with main method
 	
 Shortcut: `Alt-shift-D  J`
 
 ## Run coverage
 
-(Draft) In test classes
+(Draft)
+
+Where: In test classes
 	
 Shortcut: `Alt-shift-E  T`
 
 ## Open a type (class)
 
-(Draft) Everywhere
+(Draft)
+
+Where: Everywhere
 	
 Shortcut: `Ctrl-shift-T`
 
 ## Open a file of the workspace
 
-(Draft) Everywhere
+(Draft)
+
+Where: Everywhere
 	
 Shortcut: `Ctrl-shift-R`
 
 ## Fix import and rearrange them
 
-(Draft) Java classes
+(Draft)
+
+Where: Java classes
 	
 Shortcut: `Ctrl-shift-O`
 
 ## Open method of a class
 
-(Draft) Java classes
+(Draft)
+
+Where: Java classes
 	
 Shortcut: `Ctrl-O`
 
 ## Indent file
 
-(Draft) All known file types
+(Draft)
+
+Where: All known file types
 	
 Shortcut: `Ctrl-shift-F`
 
 ## Refactor menu: provides contextual refactor functions
 
-(Draft) Variables, methods, method's calls, classes
+(Draft)
+
+Where: Variables, methods, method's calls, classes
 	
 Shortcut: `Alt-Shift-T`
 
 ## Source menu: provides contextual source actions
 
-(Draft) Classes, mainly
+(Draft)
+
+Where: Classes, mainly
 	
 Shortcut: `Alt-Shift-S`
 
 ## Extract variable
 
-(Draft) Selecting objects or return values
+(Draft)
+
+Where: Selecting objects or return values
 	
 Shortcut: `Alt-Shift-L`
 
 ## Incremental find (search as you type)
 
-(Draft) Every text file
+(Draft)
+
+Where: Every text file
 	
 Shortcut: `Ctrl-J <start typing few characters>`
 
 ## Inspect a value
 
-(Draft) During debug sessions: in code and in Display dialog
+(Draft)
+
+Where: During debug sessions: in code and in Display dialog
 	
 Shortcut: `Ctrl-shift-I`
 
 ## Execute some code
 
-(Draft) During debug sessions: in code and in display dialog
+(Draft)
+
+Where: During debug sessions: in code and in display dialog
 	
 Shortcut: `Ctrl-U`
 
 ## Force the current method to return
 
-(Draft) During debug session
+(Draft)
+
+Where: During debug session
 	
 Shortcut: `Alt-Shift-F`
 
 ## Quickly access to views and open files
 
-(Draft) Everywhere
+(Draft)
+
+Where: Everywhere
 	
 Shortcut: `Ctrl-3`
 
 ## Go to line
 
-(Draft) In text files
+(Draft)
+
+Where: In text files
 	
 Shortcut: `Ctrl-L`
 
 ## Surround with: if, do, try, try-catch, try-finllay, loop, lock, runner, ...
 
-(Draft) Selecting lines
+(Draft)
+
+Where: Selecting lines
 	
 Shortcut: `Alt-shift-Z`
 
 ## Inline
 
-(Draft) Inline the method in the calling
+(Draft)
+
+Where: Inline the method in the calling
 	
 Shortcut: `Alt-shift-I`
 
 ## Import statically
 
-(Draft) Statically import a static method or a constant, if possible
+(Draft)
+
+Where: Statically import a static method or a constant, if possible
 	
 Shortcut: `Ctrl-shift-M`
 
 ## Go to previous/next edited place
 
-(Draft) In code
+(Draft)
+
+Where: In code
 	
 Shortcut: `Alt-{left, right arrow}`
 
 ## Show supertypes
 
-(Draft) 
+(Draft)
+
+Where: 
 	
 Shortcut: `F4`
 
 ## Go to super-implementation or definition
 
-(Draft) 
+(Draft)
+
+Where: 
 	
 Shortcut: `F3`
 
 ## Focus on popup dialogs or see contextual help
 
-(Draft) Over things
+(Draft)
+
+Where: Over things
 	
 Shortcut: `F2`
 
 ## Open call hierrarchy
 
-(Draft) Over method call
+(Draft)
+
+Where: Over method call
 	
 Shortcut: `Ctrl-alt-H`
 
 ## Search for occurrences
 
-(Draft) Over strings (not only literal strings)
+(Draft)
+
+Where: Over strings (not only literal strings)
 	
 Shortcut: `Ctrl-alt-G`
 
 ## Delete a line (or delete selected lines)
 
-(Draft) Over lines or selected lines
+(Draft)
+
+Where: Over lines or selected lines
 	
 Shortcut: `Ctrl-D`
 
