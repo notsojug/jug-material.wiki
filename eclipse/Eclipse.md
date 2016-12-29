@@ -48,6 +48,8 @@ Shortcut: `Ctrl-2 (wait) {F,L,M,R}`
 Example:
 Type `new Thing()`, then `Ctrl-2 + L`, the, at the cursor, type `myThing`. The result should be `Thing myThing = new Thing()`
 
+Animation:
+[[/eclipse/img/ctrl-2.gif|alt=ctrl-2]]
 
 ## Rename a variable/class/method/file
 
@@ -67,43 +69,45 @@ Shortcut: `test<ctrl-space><enter>`
 
 ## Run tests in normal mode
 
-(Draft)
-
 Where: In test classes
 
 Shortcut: `Alt-shift-X  T`
 
-## Run tests in debug mode
+Running tests should not be painful, this shortcut runs the current test class. If your cursor is over a method name, it runs just the current test method.
 
-(Draft)
+## Run tests in debug mode
 
 Where: In test classes
 
 Shortcut: `Alt-shift-D  T`
 
-## Run tests in normal mode
+Same as above, but in debug mode.
 
-(Draft)
+## Run main methods in normal mode
 
 Where: In classes with main method
 
 Shortcut: `Alt-shift-X  J`
 
-## Run main in debug mode
+Running classes with a `main` method is of course easy with this shortcut.
 
-(Draft)
+## Run main in debug mode
 
 Where: In classes with main method
 
 Shortcut: `Alt-shift-D  J`
 
-## Run coverage
+Same as above, but in debug mode.
 
-(Draft)
+## Run coverage
 
 Where: In test classes
 
 Shortcut: `Alt-shift-E  T`
+
+If you're into test coverage, this shortcut runs the coverage test for the current test class or method.
+
+Tip: you can see what path are covered by subsequently running single test methods and seeing how coverage changes in the tested classes.
 
 ## Open a type (class)
 
