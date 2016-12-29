@@ -326,6 +326,10 @@ This plugin provides git support in Eclipse.
 
 During debug session, while pausing, the Display dialog gives you a sort of scratchpad within the current context. You can reference variables, classes, and even execute methods. You can even force a return on the current method, if you wish.
 
+## Tasks
+
+This dialog shows a list the TODOs and other configurable comments along your code. You can use it to see where you left your work on previous sessions.
+
 # Useful but rarely used functions
 
 ## Favorite classes
