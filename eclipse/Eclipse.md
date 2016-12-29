@@ -159,7 +159,7 @@ Shortcut: `Alt-Shift-T`
 
 This menu offer a way to quickly do some refactoring action like renaming, moving methods and classes, etc.
 
-[[/eclipse/img/refactor.gif|alt=refactor]]
+[[/eclipse/img/refactor.png|alt=refactor]]
 
 ## Source menu: provides contextual source actions
 
@@ -169,7 +169,7 @@ Shortcut: `Alt-Shift-S`
 
 This menu lets you use the IDE to do some routine source action, like generating getters and setters from fields, using a delegate class, etc...
 
-[[/eclipse/img/source.gif|alt=source]]
+[[/eclipse/img/source.png|alt=source]]
 
 ## Extract variable
 
