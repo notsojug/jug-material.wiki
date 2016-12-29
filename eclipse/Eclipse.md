@@ -53,19 +53,19 @@ Animation:
 
 ## Rename a variable/class/method/file
 
-(Draft)
-
 Where: Almost everywhere, with cursor on the item
 
 Shortcut: `Alt-shift-R`
 
-## Create a test method
+[[/eclipse/img/rename.gif|alt=rename]]
 
-(Draft)
+## Create a test method
 
 Where: In a (test) class
 
 Shortcut: `test<ctrl-space><enter>`
+
+[[/eclipse/img/test.gif|alt=test]]
 
 ## Run tests in normal mode
 
@@ -137,11 +137,11 @@ This command will reorder your import, remove the unused imports, and turn the w
 
 ## Open method of a class
 
-(Draft)
-
 Where: Java classes
 
 Shortcut: `Ctrl-O`
+
+[[/eclipse/img/goto-method.gif|alt=goto-method]]
 
 ## Indent file
 
