@@ -153,19 +153,23 @@ This shortcut indents the current file. If you use Java and you have configured 
 
 ## Refactor menu: provides contextual refactor functions
 
-(Draft)
-
 Where: Variables, methods, method's calls, classes
 
 Shortcut: `Alt-Shift-T`
 
-## Source menu: provides contextual source actions
+This menu offer a way to quickly do some refactoring action like renaming, moving methods and classes, etc.
 
-(Draft)
+[[/eclipse/img/refactor.gif|alt=refactor]]
+
+## Source menu: provides contextual source actions
 
 Where: Classes, mainly
 
 Shortcut: `Alt-Shift-S`
+
+This menu lets you use the IDE to do some routine source action, like generating getters and setters from fields, using a delegate class, etc...
+
+[[/eclipse/img/source.gif|alt=source]]
 
 ## Extract variable
 
