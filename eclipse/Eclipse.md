@@ -5,7 +5,7 @@ This section will explore tips an tricks regarding the ever-famous Java IDE: Ecl
 - [Shortcuts](#shortcuts)
 - [Recommended plugins](#recommended-plugins)
 - [Useful dialogs](#useful-dialogs)
- - [Useful but rarely used functions](#useful-but-rarely-used-functions)
+- [Useful but rarely used functions](#useful-but-rarely-used-functions)
 
 # Shortcuts
 
