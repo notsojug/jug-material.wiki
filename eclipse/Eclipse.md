@@ -4,6 +4,8 @@ This section will explore tips an tricks regarding the ever-famous Java IDE: Ecl
 
 - [Shortcuts](#shortcuts)
 - [Recommended plugins](#recommended-plugins)
+- [Useful dialogs](#useful-dialogs)
+ - [Useful but rarely used functions](#useful-but-rarely-used-functions)
 
 # Shortcuts
 
@@ -13,7 +15,7 @@ Eclipse lets you complete what you thought about with a `Ctrl-space` and some ch
 
 [[/eclipse/img/ctrl-space.gif|alt=ctrl-space]]
 
-This image shows you how the shortcut helped turning `so` into `some` by triggering the auto-complete. After we pressed Enter, the first suggestion is entered. You can also choose the suggestion using the arrow keys. 
+This image shows you how the shortcut helped turning `so` into `some` by triggering the auto-complete. After we pressed Enter, the first suggestion is entered. You can also choose the suggestion using the arrow keys.
 
 Auto complete also triggers itself after you press `.` near an object, exploring the method you can call on that object. That's why after getting `some.` the user does not need to press `Ctrl-space` to trigger auto-complete again.
 
@@ -23,13 +25,17 @@ Where: Everywhere
 
 Shortcut: `Ctrl-Shift-L`
 
-If you don't know the shortcuts, learn this! Then type some characters to search for specific shortcuts	
+[[/eclipse/img/shortcut-help.png|alt=shortcut help]]
+
+If you don't know the shortcuts, learn this! Then type some characters to search for specific shortcuts
 
 ## Contextual fix
 
 Where: On errors and warnings, with cursor in the affected line or variable.
 
 Shortcut: `Ctrl-1`
+
+[[/eclipse/img/ctrl-1.gif|alt=ctrl-1]]
 
 Fixes common errors by selecting the suggested entry and pressing `<Enter>`
 
@@ -48,15 +54,15 @@ Type `new Thing()`, then `Ctrl-2 + L`, the, at the cursor, type `myThing`. The r
 (Draft)
 
 Where: Almost everywhere, with cursor on the item
-	
+
 Shortcut: `Alt-shift-R`
 
 ## Create a test method
 
 (Draft)
 
-Where: In a (test) class 
-	
+Where: In a (test) class
+
 Shortcut: `test<ctrl-space><enter>`
 
 ## Run tests in normal mode
@@ -64,7 +70,7 @@ Shortcut: `test<ctrl-space><enter>`
 (Draft)
 
 Where: In test classes
-	
+
 Shortcut: `Alt-shift-X  T`
 
 ## Run tests in debug mode
@@ -72,7 +78,7 @@ Shortcut: `Alt-shift-X  T`
 (Draft)
 
 Where: In test classes
-	
+
 Shortcut: `Alt-shift-D  T`
 
 ## Run tests in normal mode
@@ -80,7 +86,7 @@ Shortcut: `Alt-shift-D  T`
 (Draft)
 
 Where: In classes with main method
-	
+
 Shortcut: `Alt-shift-X  J`
 
 ## Run main in debug mode
@@ -88,7 +94,7 @@ Shortcut: `Alt-shift-X  J`
 (Draft)
 
 Where: In classes with main method
-	
+
 Shortcut: `Alt-shift-D  J`
 
 ## Run coverage
@@ -96,7 +102,7 @@ Shortcut: `Alt-shift-D  J`
 (Draft)
 
 Where: In test classes
-	
+
 Shortcut: `Alt-shift-E  T`
 
 ## Open a type (class)
@@ -104,7 +110,7 @@ Shortcut: `Alt-shift-E  T`
 (Draft)
 
 Where: Everywhere
-	
+
 Shortcut: `Ctrl-shift-T`
 
 ## Open a file of the workspace
@@ -112,7 +118,7 @@ Shortcut: `Ctrl-shift-T`
 (Draft)
 
 Where: Everywhere
-	
+
 Shortcut: `Ctrl-shift-R`
 
 ## Fix import and rearrange them
@@ -120,7 +126,7 @@ Shortcut: `Ctrl-shift-R`
 (Draft)
 
 Where: Java classes
-	
+
 Shortcut: `Ctrl-shift-O`
 
 ## Open method of a class
@@ -128,7 +134,7 @@ Shortcut: `Ctrl-shift-O`
 (Draft)
 
 Where: Java classes
-	
+
 Shortcut: `Ctrl-O`
 
 ## Indent file
@@ -136,7 +142,7 @@ Shortcut: `Ctrl-O`
 (Draft)
 
 Where: All known file types
-	
+
 Shortcut: `Ctrl-shift-F`
 
 ## Refactor menu: provides contextual refactor functions
@@ -144,7 +150,7 @@ Shortcut: `Ctrl-shift-F`
 (Draft)
 
 Where: Variables, methods, method's calls, classes
-	
+
 Shortcut: `Alt-Shift-T`
 
 ## Source menu: provides contextual source actions
@@ -152,7 +158,7 @@ Shortcut: `Alt-Shift-T`
 (Draft)
 
 Where: Classes, mainly
-	
+
 Shortcut: `Alt-Shift-S`
 
 ## Extract variable
@@ -160,7 +166,7 @@ Shortcut: `Alt-Shift-S`
 (Draft)
 
 Where: Selecting objects or return values
-	
+
 Shortcut: `Alt-Shift-L`
 
 ## Incremental find (search as you type)
@@ -168,7 +174,7 @@ Shortcut: `Alt-Shift-L`
 (Draft)
 
 Where: Every text file
-	
+
 Shortcut: `Ctrl-J <start typing few characters>`
 
 ## Inspect a value
@@ -176,7 +182,7 @@ Shortcut: `Ctrl-J <start typing few characters>`
 (Draft)
 
 Where: During debug sessions: in code and in Display dialog
-	
+
 Shortcut: `Ctrl-shift-I`
 
 ## Execute some code
@@ -184,7 +190,7 @@ Shortcut: `Ctrl-shift-I`
 (Draft)
 
 Where: During debug sessions: in code and in display dialog
-	
+
 Shortcut: `Ctrl-U`
 
 ## Force the current method to return
@@ -192,7 +198,7 @@ Shortcut: `Ctrl-U`
 (Draft)
 
 Where: During debug session
-	
+
 Shortcut: `Alt-Shift-F`
 
 ## Quickly access to views and open files
@@ -200,7 +206,7 @@ Shortcut: `Alt-Shift-F`
 (Draft)
 
 Where: Everywhere
-	
+
 Shortcut: `Ctrl-3`
 
 ## Go to line
@@ -208,7 +214,7 @@ Shortcut: `Ctrl-3`
 (Draft)
 
 Where: In text files
-	
+
 Shortcut: `Ctrl-L`
 
 ## Surround with: if, do, try, try-catch, try-finllay, loop, lock, runner, ...
@@ -216,7 +222,7 @@ Shortcut: `Ctrl-L`
 (Draft)
 
 Where: Selecting lines
-	
+
 Shortcut: `Alt-shift-Z`
 
 ## Inline
@@ -224,7 +230,7 @@ Shortcut: `Alt-shift-Z`
 (Draft)
 
 Where: Inline the method in the calling
-	
+
 Shortcut: `Alt-shift-I`
 
 ## Import statically
@@ -232,7 +238,7 @@ Shortcut: `Alt-shift-I`
 (Draft)
 
 Where: Statically import a static method or a constant, if possible
-	
+
 Shortcut: `Ctrl-shift-M`
 
 ## Go to previous/next edited place
@@ -240,23 +246,23 @@ Shortcut: `Ctrl-shift-M`
 (Draft)
 
 Where: In code
-	
+
 Shortcut: `Alt-{left, right arrow}`
 
 ## Show supertypes
 
 (Draft)
 
-Where: 
-	
+Where:
+
 Shortcut: `F4`
 
 ## Go to super-implementation or definition
 
 (Draft)
 
-Where: 
-	
+Where:
+
 Shortcut: `F3`
 
 ## Focus on popup dialogs or see contextual help
@@ -264,7 +270,7 @@ Shortcut: `F3`
 (Draft)
 
 Where: Over things
-	
+
 Shortcut: `F2`
 
 ## Open call hierrarchy
@@ -272,7 +278,7 @@ Shortcut: `F2`
 (Draft)
 
 Where: Over method call
-	
+
 Shortcut: `Ctrl-alt-H`
 
 ## Search for occurrences
@@ -280,7 +286,7 @@ Shortcut: `Ctrl-alt-H`
 (Draft)
 
 Where: Over strings (not only literal strings)
-	
+
 Shortcut: `Ctrl-alt-G`
 
 ## Delete a line (or delete selected lines)
@@ -288,7 +294,7 @@ Shortcut: `Ctrl-alt-G`
 (Draft)
 
 Where: Over lines or selected lines
-	
+
 Shortcut: `Ctrl-D`
 
 # Recommended plugins
@@ -303,7 +309,7 @@ It really makes your Java EE development easier.
 
 Code recommenders provide fuzzy method name search in auto complete mode.
 For example, if you have a method named `getVar()`, you would get the suggestion only after typing `getv`, while with recommenders you can just type `var` and only `getVar` and `setVar` will come.
-If you turn the option on, you also get automatic code snippet suggestion and most frequently used method suggestion. 
+If you turn the option on, you also get automatic code snippet suggestion and most frequently used method suggestion.
 
 ## EGit (default from Eclipse Mars)
 
