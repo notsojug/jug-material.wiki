@@ -111,27 +111,29 @@ Tip: you can see what path are covered by subsequently running single test metho
 
 ## Open a type (class)
 
-(Draft)
-
 Where: Everywhere
 
 Shortcut: `Ctrl-shift-T`
 
-## Open a file of the workspace
+This opens a dialog to open types and classes. This dialog has no fuzzy search, but accepts `*` as a wildcard.
 
-(Draft)
+[[/eclipse/img/open-type.png|alt=Open type]]
+
+## Open a file of the workspace
 
 Where: Everywhere
 
 Shortcut: `Ctrl-shift-R`
 
-## Fix import and rearrange them
+Like the above, but for all file types.
 
-(Draft)
+## Fix import and rearrange them
 
 Where: Java classes
 
 Shortcut: `Ctrl-shift-O`
+
+This command will reorder your import, remove the unused imports, and turn the whole-package imports into class imports.
 
 ## Open method of a class
 
@@ -143,11 +145,11 @@ Shortcut: `Ctrl-O`
 
 ## Indent file
 
-(Draft)
-
 Where: All known file types
 
 Shortcut: `Ctrl-shift-F`
+
+This shortcut indents the current file. If you use Java and you have configured the checkstyle plugin, this command will oblige the rules of the plugin.
 
 ## Refactor menu: provides contextual refactor functions
 
@@ -167,19 +169,20 @@ Shortcut: `Alt-Shift-S`
 
 ## Extract variable
 
-(Draft)
-
 Where: Selecting objects or return values
 
 Shortcut: `Alt-Shift-L`
 
-## Incremental find (search as you type)
+This is the same as `Ctrl-2 L`, but in a single shortcut.
 
-(Draft)
+## Incremental find (search as you type)
 
 Where: Every text file
 
 Shortcut: `Ctrl-J <start typing few characters>`
+
+This works faster than the usual search dialog: it is a search-as-you-type facility that helps you find the right spot.
+If you need to jump to the next location, just press again `Ctrl-J`.
 
 ## Inspect a value
 
@@ -215,11 +218,11 @@ Shortcut: `Ctrl-3`
 
 ## Go to line
 
-(Draft)
-
 Where: In text files
 
 Shortcut: `Ctrl-L`
+
+This opens a dialog window to let you jump to a given code line.
 
 ## Surround with: if, do, try, try-catch, try-finllay, loop, lock, runner, ...
 
@@ -247,11 +250,13 @@ Shortcut: `Ctrl-shift-M`
 
 ## Go to previous/next edited place
 
-(Draft)
-
 Where: In code
 
 Shortcut: `Alt-{left, right arrow}`
+
+If you edit multiple files or you are just exploring code,
+you will need to go back-and-forth between them.
+These shortcuts will help you avoid using the mouse to navigate the code.
 
 ## Show supertypes
 
@@ -271,15 +276,11 @@ Shortcut: `F3`
 
 ## Focus on popup dialogs or see contextual help
 
-(Draft)
-
 Where: Over things
 
 Shortcut: `F2`
 
 ## Open call hierrarchy
-
-(Draft)
 
 Where: Over method call
 
@@ -287,15 +288,11 @@ Shortcut: `Ctrl-alt-H`
 
 ## Search for occurrences
 
-(Draft)
-
 Where: Over strings (not only literal strings)
 
 Shortcut: `Ctrl-alt-G`
 
 ## Delete a line (or delete selected lines)
-
-(Draft)
 
 Where: Over lines or selected lines
 
