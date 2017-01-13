@@ -244,27 +244,33 @@ This opens a dialog window to let you jump to a given code line.
 
 ## Surround with: if, do, try, try-catch, try-finally, loop, lock, runner, ...
 
-(Draft)
-
 Where: Selecting lines
 
 Shortcut: `Alt-shift-Z`
 
+Provides a menu to surround portions of code with common code snippets, such as try-catches, or loops.
+
+[[/eclipse/img/alt-shift-z.gif|alt=alt-shift-z]]
+
 ## Inline
 
-(Draft)
-
-Where: Inline the method in the calling
+Where: Inline the method in the calling site(s)
 
 Shortcut: `Alt-shift-I`
 
-## Import statically
+You can inline a called method with a shortcut, either from the call site(s) or from the method itself. If possible, you can also choose to remove the original method after the refactoring.
 
-(Draft)
+[[/eclipse/img/inline.gif|alt=inline]]
+
+## Import statically
 
 Where: Statically import a static method or a constant, if possible
 
 Shortcut: `Ctrl-shift-M`
+
+The IDE knows that you can statically import classes' methods. A shortcut helps you switch from class import to static (method) import.
+
+E.g. when using EasyMock, you can stumble upon the occasional `EasyMock.createMock(...)`, if you hit the shortcut with the cursor over the `createMock`, the IDE enables the static import for the method, allowing you to just use `createMock(...)`.
 
 ## Go to previous/next edited place
 
