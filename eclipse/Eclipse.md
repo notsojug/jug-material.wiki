@@ -188,13 +188,23 @@ Shortcut: `Ctrl-J <start typing few characters>`
 This works faster than the usual search dialog: it is a search-as-you-type facility that helps you find the right spot.
 If you need to jump to the next location, just press again `Ctrl-J`.
 
-## Inspect a value
+## Toggle breakpoint
 
-(Draft)
+Where: Every code file
+
+Shortcut `Ctrl-Shift-B`
+
+Toggles a breakpoint for the current line
+
+## Inspect a value
 
 Where: During debug sessions: in code and in Display dialog
 
 Shortcut: `Ctrl-shift-I`
+
+This shortcut helps you inspect the value of variables or expressions during debug sessions
+
+[[/eclipse/img/inspect.png|alt=inspect]]
 
 ## Execute some code
 
