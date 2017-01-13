@@ -208,11 +208,13 @@ This shortcut helps you inspect the value of variables or expressions during deb
 
 ## Execute some code
 
-(Draft)
-
 Where: During debug sessions: in code and in display dialog
 
 Shortcut: `Ctrl-U`
+
+Just select some piece code from the running code, or just write something in the display dialog, hit the shortcut, and execute the selected lines!
+
+[[/eclipse/img/execute.png|alt=execute]]
 
 ## Force the current method to return
 
