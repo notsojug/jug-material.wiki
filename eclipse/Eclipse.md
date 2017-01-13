@@ -226,11 +226,13 @@ You can force the currently debugged method to return with this shortcuts. It wo
 
 ## Quickly access to views and open files
 
-(Draft)
-
 Where: Everywhere
 
 Shortcut: `Ctrl-3`
+
+You can jump to a special searchbox from everywhere by pressing this shortcut. The search box lets you navigate between dialogs, files, and perspectives, just type some letters.
+
+[[/eclipse/img/ctrl-3.png|alt=ctrl-3]]
 
 ## Go to line
 
