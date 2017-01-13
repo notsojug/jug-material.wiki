@@ -218,11 +218,11 @@ Just select some piece code from the running code, or just write something in th
 
 ## Force the current method to return
 
-(Draft)
-
 Where: During debug session
 
 Shortcut: `Alt-Shift-F`
+
+You can force the currently debugged method to return with this shortcuts. It works on void method simply by pressing the shortcut. It also works on methods that return objects, and you can also provide a different object to be returned: just create that object in the display dialog, select it, and press the shortcut!
 
 ## Quickly access to views and open files
 
@@ -274,13 +274,15 @@ If you edit multiple files or you are just exploring code,
 you will need to go back-and-forth between them.
 These shortcuts will help you avoid using the mouse to navigate the code.
 
-## Show supertypes
+## Show supertypes / type hierarchy
 
-(Draft)
-
-Where:
+Where: from code
 
 Shortcut: `F4`
+
+Select a type and press the shortcut to see its hierarchy.
+
+[[/eclipse/img/hierarchy.png|alt=hierarchy]]
 
 ## Go to super-implementation or definition
 
