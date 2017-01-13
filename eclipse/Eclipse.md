@@ -240,7 +240,7 @@ Shortcut: `Ctrl-L`
 
 This opens a dialog window to let you jump to a given code line.
 
-## Surround with: if, do, try, try-catch, try-finllay, loop, lock, runner, ...
+## Surround with: if, do, try, try-catch, try-finally, loop, lock, runner, ...
 
 (Draft)
 
@@ -284,13 +284,19 @@ Select a type and press the shortcut to see its hierarchy.
 
 [[/eclipse/img/hierarchy.png|alt=hierarchy]]
 
-## Go to super-implementation or definition
+## Go to declaration
 
-(Draft)
-
-Where:
+Where: From places where a method is used
 
 Shortcut: `F3`
+
+It teleports you to the declaration of a method.
+
+## Go to super-implementation
+
+This is not bounded to a shortcut by default, but you can bind it to a shortcut of your choice.
+
+This is useful in java 8, where some methods are defined in an interface, rather than in a class.
 
 ## Focus on popup dialogs or see contextual help
 
