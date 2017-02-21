@@ -367,7 +367,7 @@ In this list you can put your most favorite classes. This will come very useful 
 For example, if you frequently write tests with EasyMock, you stumble upon the class `EasyMock.createMock()` or `EasyMock.expect()`, which does not work unless you pre-import all the class' static methods.
 With favorite classes, you just type `createMock` and a `Ctrl-space` will import just the required method statically for you.
 
-Pro tip: use it for java 8 `Collectors` class, for assertj's `Assertions`, and for `EasyMock` for maximum productivity boost.
+Pro tip: use it for java 8 `Collectors` class, for assertj's `Assertions`, `EasyMock`, `javaslang.API`, and `javaslang.Predicates` for maximum productivity boost.
 
 ## Templates
 
